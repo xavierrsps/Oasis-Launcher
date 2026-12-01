@@ -1,7 +1,7 @@
 {
-  "version": "rev241-2026-11-24-fix",
+  "version": "rev243-2026-12-02",
   "filename": "Oasis.jar",
-  "url": "https://github.com/xavierrsps/Oasis-Launcher/releases/download/client-rev241-20261124-fix/Oasis.jar",
-  "sha256": "802467da13aace941da9a706e33fc7b06e42e8e43d91a6d2e3867a085eff156e",
-  "size": 33769854
+  "url": "https://github.com/xavierrsps/Oasis-Launcher/releases/download/client-rev243-20261202/Oasis.jar",
+  "sha256": "930e1204c39f3b1ce23059110ba1002d3f91041e3e3a3a22cc0f357e61c21afb",
+  "size": 35263615
 }
